@@ -1,0 +1,6 @@
+{
+  "name": "نفحات من سورة الإخلاص وآية الكرسي",
+  "description": "كتاب نفحات من سورة الإخلاص ونفحات من آية الكرسي للدكتور مالك عبدالرحمن الرميمة مع القراءة التفاعلية ومسبحة الأذكار والمشاركة والتفسير الإيماني.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
